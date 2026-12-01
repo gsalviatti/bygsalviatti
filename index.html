@@ -4,10 +4,10 @@
   <meta charset="UTF-8"/>
   <meta name='impact-site-verification' value='1f7e1250-b5a9-4c26-8446-2a829442ba5c'>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <meta name="description" content="FollowingGabi — travel creator and hotel content partner creating bilingual content across Italy, Brazil and the USA."/>
   <title>Gabi Salviatti | Travel Creator & Hotel Content Partner</title>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
   <style>
     :root {
       --cream: #faf7f2;
@@ -350,7 +350,21 @@
       .italy-feature-large { grid-column:auto; grid-row:auto; min-height:330px; }
     }
 
-</style>
+
+    html { scroll-padding-top:5.5rem; }
+    .hospitality-hero { margin-top:60px; padding:clamp(2.6rem,7vw,6rem) 0; background:#252821; color:#fff; }
+    .hospitality-hero h1 { max-width:11ch; font-family:'Playfair Display',Georgia,serif; font-weight:700; font-size:clamp(2.8rem,6.2vw,6.1rem); line-height:.99; letter-spacing:-.045em; }
+    .hospitality-name { color:#f3c4a7; font-weight:700; }
+    .hospitality-copy { max-width:43ch; color:#e9e1d8; font-size:1.05rem; }
+    .hospitality-hero .btn { min-height:44px; display:inline-flex; align-items:center; }
+    .hospitality-cta { --bs-btn-bg:#f3c4a7; --bs-btn-color:#252821; --bs-btn-border-color:#f3c4a7; --bs-btn-hover-bg:#ffe1cf; --bs-btn-hover-color:#252821; --bs-btn-hover-border-color:#ffe1cf; }
+    .hospitality-feature { overflow:hidden; border-radius:.85rem; background:#fff8f0; color:#2a1f1a; }
+    .hospitality-feature img { width:100%; aspect-ratio:4/3; object-fit:cover; display:block; }
+    .hospitality-feature figcaption { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.25rem .75rem; padding:.8rem 1rem; font-weight:650; }
+    .hospitality-feature figcaption span { font-weight:400; }
+    :focus-visible { outline:3px solid #9e583d; outline-offset:4px; }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  </style>
 </head>
 <body>
 
@@ -367,65 +381,67 @@
 </nav>
 
 <!-- HERO -->
-<section class="hero" id="home">
-  <div class="hero-left">
-    <div class="hero-tag">Travel Creator · Hotel Content Partner · Bilingual EN/PT</div>
-    <h1 class="hero-title">
-      Photo and video content
-      <em>for hotels and travel brands.</em>
-    </h1>
-    <p class="hero-desc">
-      I'm Gabi, a Brazil-based travel creator. I produce photo and video content in English and Portuguese, with hospitality work across Brazil and Italy’s Puglia region.
-    </p>
-    <div class="hero-btns">
-      <a href="#contact" class="btn-rose">Inquire about a hotel shoot →</a>
-      <a href="#work" class="btn-ghost">Explore My Work</a>
+<section class="hospitality-hero" id="home">
+  <div class="container"><div class="row g-4 g-lg-5 align-items-center">
+    <div class="col-lg-6">
+      <p class="hospitality-name mb-3">@followinggabi</p>
+      <h1>Photo and video for hotels and travel brands.</h1>
+      <p class="hospitality-copy my-4">I’m Gabi, a Brazil-based creator. I film the details guests want to see before they book, from rooms and breakfast to the neighborhood around the property. I create in English and Portuguese.</p>
+      <div class="d-flex flex-wrap gap-2">
+        <a href="#contact" class="btn hospitality-cta">Inquire about a shoot</a>
+        <a href="#italy-now" class="btn btn-outline-light">See my Puglia work</a>
+      </div>
     </div>
-    <div class="hero-stats">
-      <div><div class="hero-stat-num">🇮🇹</div><div class="hero-stat-label">Puglia portfolio</div></div>
-      <div><div class="hero-stat-num">BR·US·IT</div><div class="hero-stat-label">Global Perspective</div></div>
-      <div><div class="hero-stat-num">EN+PT</div><div class="hero-stat-label">Bilingual Content</div></div>
+    <div class="col-lg-6">
+      <figure class="hospitality-feature mb-0">
+        <img src="assets/italy/italy_harbor_sunset.jpeg" alt="Harbor at sunset on the Puglia coast" fetchpriority="high">
+        <figcaption>Puglia, Italy <span>Destination photography</span></figcaption>
+      </figure>
     </div>
-  </div>
-  <div class="hero-right">
-    <div class="collage-img ci-main">
-      <img src="assets/portfolio/gabi-hero.jpg" alt="Gabi Salviatti"/>
+  </div></div>
+</section>
+
+<!-- ITALY NOW -->
+<section class="italy-now" id="italy-now">
+  <div class="italy-now-inner">
+    <div class="section-header">
+      <div class="eyebrow">Destination Portfolio · Italy</div>
+      <h2 class="section-title">Hospitality and travel <em>in Puglia.</em></h2>
+      <p class="italy-intro">This collection features work from my time in Puglia, from coastal towns and local restaurants to scenes that help guests picture a trip.</p>
     </div>
-    <div class="collage-img ci-2">
-      <img src="assets/portfolio/oakberry.jpg" alt="Oakberry Acai"/>
+
+    <div class="italy-feature-grid">
+      <figure class="italy-feature italy-feature-large">
+        <img src="assets/italy/italy_harbor_sunset.jpeg" alt="Sunset harbor in Puglia, Italy">
+        <figcaption><strong>Puglia at golden hour</strong><span>Destination storytelling</span></figcaption>
+      </figure>
+
+      <figure class="italy-feature">
+        <img src="assets/italy/italy_gabi_restaurant.jpg" alt="Gabi dining in Italy">
+        <figcaption><strong>Italy, lived — not staged</strong><span>Creator lifestyle</span></figcaption>
+      </figure>
+
+      <figure class="italy-feature">
+        <img src="assets/italy/italy_gelato_street.jpeg" alt="Gelato in an Italian street">
+        <figcaption><strong>Small moments people travel for</strong><span>Food + place</span></figcaption>
+      </figure>
+
+      <figure class="italy-feature">
+        <img src="assets/italy/italy_dinner_street.jpeg" alt="Dinner on a street in Italy">
+        <figcaption><strong>Food is part of the destination</strong><span>Restaurant content</span></figcaption>
+      </figure>
+
+      <figure class="italy-feature">
+        <img src="assets/italy/italy_aperitivo_pizza.png" alt="Aperitivo and pizza in Italy">
+        <figcaption><strong>Aperitivo culture</strong><span>Hospitality + lifestyle</span></figcaption>
+      </figure>
     </div>
-    <div class="collage-img ci-3">
-      <img src="assets/portfolio/mana-poke.jpg" alt="Mana Poke"/>
-    </div>
-    <div class="collage-img ci-4">
-      <img src="assets/portfolio/product-ugc.jpg" alt="Product UGC"/>
+
+    <div class="italy-city-row">
+      <span>Lecce</span><span>Bari</span><span>Polignano a Mare</span><span>Monopoli</span><span>Gallipoli</span><span>Torre dell'Orso</span>
     </div>
   </div>
 </section>
-
-<!-- MARQUEE -->
-<div class="marquee-wrap">
-  <div class="marquee-track">
-    <span class="marquee-item">UGC Creator</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">Food & Lifestyle</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">Wellness</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">Travel Content</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">Bilingual EN/PT</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">Brand Partnerships</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">Brazil × USA × Italy</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">Reels & TikTok</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">Photo & Video</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">UGC Creator</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">Food & Lifestyle</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">Wellness</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">Travel Content</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">Bilingual EN/PT</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">Brand Partnerships</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">Brazil × USA × Italy</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">Reels & TikTok</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">Photo & Video</span><span class="marquee-dot">✦</span>
-  </div>
-</div>
 
 <!-- ABOUT -->
 <section class="about" id="about">
@@ -469,48 +485,6 @@
   </div>
 </section>
 
-
-<!-- ITALY NOW -->
-<section class="italy-now" id="italy-now">
-  <div class="italy-now-inner">
-    <div class="section-header">
-      <div class="eyebrow">Destination Portfolio · Italy</div>
-      <h2 class="section-title">Hospitality and travel <em>in Puglia.</em></h2>
-      <p class="italy-intro">This collection features work from my time in Puglia, from coastal towns and local restaurants to scenes that help guests picture a trip.</p>
-    </div>
-
-    <div class="italy-feature-grid">
-      <figure class="italy-feature italy-feature-large">
-        <img src="assets/italy/italy_harbor_sunset.jpeg" alt="Sunset harbor in Puglia, Italy">
-        <figcaption><strong>Puglia at golden hour</strong><span>Destination storytelling</span></figcaption>
-      </figure>
-
-      <figure class="italy-feature">
-        <img src="assets/italy/italy_gabi_restaurant.jpg" alt="Gabi dining in Italy">
-        <figcaption><strong>Italy, lived — not staged</strong><span>Creator lifestyle</span></figcaption>
-      </figure>
-
-      <figure class="italy-feature">
-        <img src="assets/italy/italy_gelato_street.jpeg" alt="Gelato in an Italian street">
-        <figcaption><strong>Small moments people travel for</strong><span>Food + place</span></figcaption>
-      </figure>
-
-      <figure class="italy-feature">
-        <img src="assets/italy/italy_dinner_street.jpeg" alt="Dinner on a street in Italy">
-        <figcaption><strong>Food is part of the destination</strong><span>Restaurant content</span></figcaption>
-      </figure>
-
-      <figure class="italy-feature">
-        <img src="assets/italy/italy_aperitivo_pizza.png" alt="Aperitivo and pizza in Italy">
-        <figcaption><strong>Aperitivo culture</strong><span>Hospitality + lifestyle</span></figcaption>
-      </figure>
-    </div>
-
-    <div class="italy-city-row">
-      <span>Lecce</span><span>Bari</span><span>Polignano a Mare</span><span>Monopoli</span><span>Gallipoli</span><span>Torre dell'Orso</span>
-    </div>
-  </div>
-</section>
 
 <!-- PHOTO WORK -->
 <section class="work" id="work">
